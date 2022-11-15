@@ -19,4 +19,4 @@ Example command:
 * out = name of output file
 * db = the blast database (or last database) of the reference ORFs 
 * evalue = evalue cutoff (we used 0.001 here)
-* outfmt = output format (we used 6 here because it makes the output a tab-separated table. it has no headers, but those can be found [here](https://www.metagenomics.wiki/tools/blast/blastn-output-format-6).
+* outfmt = output format we used 6 here because it makes the output a tab-separated table. it has no headers, but those can be found [here](https://www.metagenomics.wiki/tools/blast/blastn-output-format-6).
