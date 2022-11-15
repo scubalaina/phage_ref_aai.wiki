@@ -1,4 +1,4 @@
-**First, make your reference database.**
+## **First, make your reference database.**
 
 Example command:
 `makeblastdb -in caudo_inphared_orfs_nucl.fna -dbtype nucl -out caudo_inphared_genes_blastdb -parse_seqids `
@@ -9,7 +9,7 @@ out = name of output database
 parse_seqids = not really sure but i think it keeps track of sequence IDs when the database is made and doesn't create new IDs
 
 
-**Then, run the blast search.**
+## **Then, run the blast search.**
 
 Example command:
 
