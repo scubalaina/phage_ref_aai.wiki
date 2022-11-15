@@ -16,4 +16,4 @@ Instructions [here](https://github.com/scubalaina/phage_ref_aai/wiki/Calculate-m
 
 4. Get the top family of a phage (with different criteria (e.g. most shared genes, highest AAI)).
 
-Instructions here.
+Instructions [here](https://github.com/scubalaina/phage_ref_aai/wiki/Get-the-top-family).
