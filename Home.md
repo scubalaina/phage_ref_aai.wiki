@@ -12,7 +12,8 @@ Instructions [here](https://github.com/scubalaina/phage_ref_aai/wiki/Calculate-A
 
 3. Get the maximum ANI of a phage to a member of each family it hit to. For example, if phageA hit to 10 Autographiviridae, the reference it hit to best would be reported (in addition to the number of references in that family that it shared a gene with - 10 here)
 
-Instructions here.
+Instructions [here](https://github.com/scubalaina/phage_ref_aai/wiki/Calculate-maximum-ANI-for-each-family-a-phage-hits).
 
 4. Get the top family of a phage (with different criteria (e.g. most shared genes, highest AAI)).
+
 Instructions here.
